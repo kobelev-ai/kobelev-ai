@@ -3,7 +3,7 @@
 Building agentic systems that non-technical executives actually use — and teaching them to build their own.
 
 **Now**
-- **[Yar](https://github.com/kobelev-ai/yar)** — an agentic chief-of-staff OS on Claude Code: meeting pipelines → tasks, projects and long-term memory; a Telegram bot wired to headless Claude on a home server; a bench of custom subagents (researchers, critics, document generators). Piloted by 7–8 executives.
+- **[Yar](https://github.com/kobelev-ai/yar)** — an agentic chief-of-staff OS on Claude Code: meeting pipelines → tasks, projects and long-term memory; a Telegram bot wired to headless Claude on a home server; a bench of custom subagents (researchers, critics, document generators). Piloted by 10+ executives.
 - **AI transformation at Yakov & Partners** (ex-McKinsey) — adoption, enablement and multi-agent systems for core consulting workflows. Public case studies — 2026.
 - **AI-consigliere practice** — hands-on AI adoption with CEOs and C-level.
 
