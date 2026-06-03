@@ -13,4 +13,4 @@ Building agentic systems that non-technical executives actually use — and teac
 
 Most of my work lives in private repos — client systems and Yar itself. Happy to do a live walkthrough.
 
-📫 serg@kobelev.ai · TG [@kobelevs](https://t.me/kobelevs) · [@AI_Simplicity](https://t.me/AI_Simplicity)
+📫 serg@kobelev.ai · [LinkedIn](https://www.linkedin.com/in/serg-kobelev/) · TG [@kobelevs](https://t.me/kobelevs) · [@AI_Simplicity](https://t.me/AI_Simplicity)
